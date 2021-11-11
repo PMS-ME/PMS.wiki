@@ -1,4 +1,5 @@
 **What Is Floating Jetty? And Why Is There a Need to Choose It Right?**
+
 A floating dock, also called a  or floating dry dock, plays a double role as it allows to float on water and is also suspended. It acts as a floating stage or floating pontoon stage that allows other boats to stay and stand. Floating jetties are used in stagnant and standing water. It aids in the parking of boating jetties and the entrance and exit of swimmers and bathers. The multi-purpose floating jetties are also helpful and valuable as , floating docks, and floating bridges. 
 
 One needs to choose the right floating jetties as these are costly and demand time to be made. Any fault in them makes your experience risky. So considerations and the right carpenter or material are necessary for getting the right jetties.
